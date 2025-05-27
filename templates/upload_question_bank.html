@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Upload Question Bank</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    </head>
+    <body class="bg-light">
+        <div class="container text-center my-5">
+            <h2 class="mb-4">Upload Question Bank</h2>
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <div class="alert alert-{{ category }}">
+                            {{ message }}
+                        </div>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+            <form action="/upload_question_bank" method="POST" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label>Grade:</label>
+                    <input type="text" name="grade" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Subject:</label>
+                    <input type="text" name="subject" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Difficulty:</label>
+                    <select name="difficulty" class="form-control" required>
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Number of Questions to Generate:</label>
+                    <input type="number" name="num_questions" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Upload Question Bank (Excel only):</label>
+                    <input type="file" name="question_bank" class="form-control-file" required>
+                </div>
+                <button type="submit" class="btn btn-success">Upload and Populate</button>
+            </form>
+        </div>
+    </body>
+</html>
