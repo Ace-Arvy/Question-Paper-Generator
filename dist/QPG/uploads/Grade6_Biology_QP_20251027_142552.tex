@@ -1,0 +1,121 @@
+\documentclass[12pt, a4paper]{exam}
+\% Essential packages for PDFLaTeX compatibility
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage{gensymb}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{mathrsfs}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.15}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{tcolorbox}
+
+
+
+\usepackage{hyperref}
+\usetikzlibrary{shadows,patterns,shapes.geometric,calc,positioning,arrows.meta}
+
+\% PAGE GEOMETRY \& SPACING
+\geometry{a4paper, margin=1.5cm, top=2cm, bottom=2cm, headheight=15pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\renewcommand{\baselinestretch}{1.1}
+
+\% CUSTOM COLORS
+\definecolor{ashokablue}{RGB}{0, 82, 155}
+\definecolor{ashokagold}{RGB}{255, 204, 0}
+\definecolor{lightblue}{RGB}{240, 248, 255}
+
+\% HEADER \& FOOTER
+\pagestyle{headandfoot}
+\firstpageheader{} {} {\textbf{Document No. ACA/R/08 Rev. 00 Date : 02.02.2022}}
+\runningheader{} {} {}
+\firstpagefooter{2025-26/Assessment I/Grade 6/Biology} {} {\textbf{Page \thepage\ of \pageref{LastPage}}}
+\runningfooter{2025-26/Assessment I/Grade 6/Biology} {} {\textbf{Page \thepage\ of \pageref{LastPage}}}
+
+\% Section formatting
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection}{1em}{}
+\titlespacing{\section}{0pt}{12pt}{6pt}
+
+\% Question formatting
+\renewcommand{\questionshook}{\setlength{\itemsep}{12pt}}
+\renewcommand{\partshook}{\setlength{\itemsep}{8pt}}
+
+\begin{document}
+
+\% LOGO \& HEADER
+\begin{center}
+\textbf{\textcolor{ashokablue}{ASHOKA GROUP OF SCHOOLS}}\\
+\vspace{0.2cm}
+\textbf{ACADEMIC SESSION 2025–2026}\\
+\vspace{0.3cm}
+\textbf{ASSESSMENT 1}\\
+\vspace{0.3cm}
+\textbf{GRADE 6}\\
+\vspace{0.3cm}
+\textbf{Maximum Marks: 10 \hfill BIOLOGY \hfill \hspace{1cm} Time: 2 Hours }\\
+\vspace{0.5cm}
+
+\% Instructions box
+\tikzstyle{mybox} = [draw=ashokablue, fill=lightblue, very thick, rectangle, rounded corners, inner sep=10pt, inner ysep=10pt]
+\begin{tikzpicture}
+\node [mybox] {
+\begin{minipage}{0.95\textwidth}
+\begin{center}
+\textbf{\color{ashokablue}INSTRUCTIONS}
+\end{center}
+\begin{itemize}[leftmargin=*]
+\item Answer to this paper must be written on the paper provided separately.
+\item You will not be allowed to write during the first 15 minutes. This time is to be spent in reading the question paper.
+\item The time given at the head of this paper is the time allowed for writing the answers.
+\item Attempt all questions from \textbf{Section I} and any \textbf{four} questions from \textbf{Section II}.
+\item The intended marks for questions or parts of questions are given in brackets [ ].
+\item All working, including rough work, should be done on the same sheet as the rest of the answer.
+\item Draw neat diagrams wherever necessary.
+\end{itemize}
+\end{minipage}
+};
+\end{tikzpicture}
+\end{center}
+
+\begin{center}
+\textbf{\color{black} SECTION I (5 Marks) \\ (Attempt all questions)}
+\end{center}
+
+\begin{questions}
+\item Image for Question 1: A digital image showing two identical potted plants, side-by-side.
+- The plant on the left (labeled 'Plant X') is vibrant green, with several healthy, upright leaves and a sturdy stem, appearing to be thriving. Below it, text reads: "Plant X: Grown with adequate sunlight, water, and soil nutrients for 2 weeks."
+- The plant on the right (labeled 'Plant Y') is noticeably smaller, its leaves are pale yellow or slightly brownish, some are drooping, and the stem appears weak. Below it, text reads: "Plant Y: Grown in a dark cupboard with adequate water and soil nutrients for 2 weeks."
+Look at the image showing Plant X and Plant Y. Both plants were given the same amount of water and soil nutrients for two weeks.
+(a) Describe two observable differences between Plant X and Plant Y.(b) Explain the most likely reason for the differences you described in (a), referring to the conditions each plant was grown under.(c) Imagine you are a scientist designing a garden for a school. Based on your observations and scientific understanding, evaluate whether growing plants in conditions similar to Plant X or Plant Y would be more successful for healthy plant growth. Justify your evaluation with scientific reasons.\hfill \textbf{(2 marks)}
+
+\end{questions}
+
+\begin{center}
+\textbf{\Large }
+\end{center}
+
+\end{document}
